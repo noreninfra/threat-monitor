@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-05T09:23:39.195450+00:00",
+  "mode": "live",
+  "run_status": "complete",
+  "contains_known_synthetic_data": true,
+  "real_api_verified": true,
+  "real_vulners_verified": true,
+  "parameters": {"dns_threshold": 10, "dns_window_seconds": 60, "vt_malicious_threshold": 3, "cvss_threshold": 7.0},
+  "sources": {"suricata": {"status": "ok", "path": "suricata_eve.jsonl", "events": 98, "invalid_lines": 0, "sha256": "ead1c88c9de14edfb5cf793e80223b1217ffdab3da0be33b64b86e46d746169c", "data_kind": "synthetic_example"}, "virustotal": {"status": "ok", "transport": "https", "successful_reports": 1, "api_requests": 1}, "vulners": {"status": "ok", "transport": "https", "successful_reports": 3, "api_requests": 3, "selection_truncated": false, "selected_cves": ["CVE-2021-44228", "CVE-2023-38545", "CVE-2023-38546"], "without_cvss": 0}},
+  "summary": {"findings": 7, "by_rule": {"suricata_alert": 3, "dns_rate": 2, "vt_reputation": 0, "vulners_cvss": 2}},
+  "vt_observations": [{"ip": "1.1.1.1", "stats": {"malicious": 1, "suspicious": 0, "harmless": 57, "undetected": 34}}],
+  "vulners_observations": [{"cve": "CVE-2021-44228", "cvss_score": 10.0, "cvss_version": "3.1", "product": "Apache Log4j Core"}, {"cve": "CVE-2023-38545", "cvss_score": 9.8, "cvss_version": "3.1", "product": "curl/libcurl"}, {"cve": "CVE-2023-38546", "cvss_score": 3.7, "cvss_version": "3.1", "product": "curl/libcurl"}],
+  "warnings": [],
+  "errors": [],
+  "notifications": {"telegram": {"status": "disabled"}, "email": {"status": "disabled"}},
+  "findings": [
+    {"id": "T001", "source": "suricata", "rule": "suricata_alert", "ip": "203.0.113.10", "level": "high", "description": "LAB: потенциально небезопасное обращение к приложению с Apache Log4j", "evidence": {"timestamp": "2026-11-16T12:01:00+00:00", "severity": 1, "signature_id": 9900001, "src_ip": "203.0.113.10", "dest_ip": "10.10.0.15", "suricata_action": "allowed"}, "reaction": {"action": "notify", "executed_block": false}},
+    {"id": "T002", "source": "suricata", "rule": "suricata_alert", "ip": "203.0.113.10", "level": "medium", "description": "LAB: событие сетевого соединения, связанное с проверкой libcurl", "evidence": {"timestamp": "2026-11-16T12:01:01+00:00", "severity": 2, "signature_id": 9900002, "src_ip": "203.0.113.10", "dest_ip": "10.10.0.15", "suricata_action": "allowed"}, "reaction": {"action": "notify", "executed_block": false}},
+    {"id": "T003", "source": "suricata", "rule": "suricata_alert", "ip": "198.51.100.20", "level": "medium", "description": "LAB Repeated connection attempts", "evidence": {"timestamp": "2026-11-16T12:01:02+00:00", "severity": 2, "signature_id": 9900003, "src_ip": "198.51.100.20", "dest_ip": "10.10.0.15", "suricata_action": "allowed"}, "reaction": {"action": "notify", "executed_block": false}},
+    {"id": "T004", "source": "suricata", "rule": "dns_rate", "ip": "10.10.0.15", "level": "medium", "description": "Частые DNS-запросы: 18 за 60 с", "evidence": {"count": 18, "threshold": 10, "window_start": "2026-11-16T12:00:24+00:00", "window_end": "2026-11-16T12:01:24+00:00", "interval": "(window_start, window_end]"}, "reaction": {"action": "notify", "executed_block": false}},
+    {"id": "T005", "source": "suricata", "rule": "dns_rate", "ip": "10.10.0.25", "level": "medium", "description": "Частые DNS-запросы: 12 за 60 с", "evidence": {"count": 12, "threshold": 10, "window_start": "2026-11-16T12:00:45+00:00", "window_end": "2026-11-16T12:01:45+00:00", "interval": "(window_start, window_end]"}, "reaction": {"action": "notify", "executed_block": false}},
+    {"id": "T006", "source": "vulners", "rule": "vulners_cvss", "ip": null, "level": "critical", "description": "CVE-2021-44228: CVSS 10.0. Проверить версии Apache Log4j Core и обновить затронутые установки по бюллетеню поставщика.", "evidence": {"cve": "CVE-2021-44228", "cvss_score": 10.0, "cvss_version": "3.1", "product": "Apache Log4j Core", "threshold": 7.0, "recommendation": "Проверить версии Apache Log4j Core и обновить затронутые установки по бюллетеню поставщика."}, "reaction": {"action": "recommend_update", "executed_block": false}},
+    {"id": "T007", "source": "vulners", "rule": "vulners_cvss", "ip": null, "level": "critical", "description": "CVE-2023-38545: CVSS 9.8. Проверить версии curl/libcurl и обновить затронутые установки по бюллетеню поставщика.", "evidence": {"cve": "CVE-2023-38545", "cvss_score": 9.8, "cvss_version": "3.1", "product": "curl/libcurl", "threshold": 7.0, "recommendation": "Проверить версии curl/libcurl и обновить затронутые установки по бюллетеню поставщика."}, "reaction": {"action": "recommend_update", "executed_block": false}}
+  ]
+}

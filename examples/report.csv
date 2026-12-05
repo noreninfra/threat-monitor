@@ -1,0 +1,10 @@
+﻿id,source,rule,ip,level,description,cve,cvss_score,action,executed_block
+T001,suricata,suricata_alert,203.0.113.10,high,LAB: потенциально небезопасное обращение к приложению с Apache Log4j,,,notify,false
+T002,suricata,suricata_alert,203.0.113.10,medium,"LAB: событие сетевого соединения, связанное с проверкой libcurl",,,notify,false
+T003,suricata,suricata_alert,198.51.100.20,medium,LAB Repeated connection attempts,,,notify,false
+T004,suricata,dns_rate,10.10.0.15,medium,Частые DNS-запросы: 18 за 60 с,,,notify,false
+T005,suricata,dns_rate,10.10.0.25,medium,Частые DNS-запросы: 12 за 60 с,,,notify,false
+T006,virustotal,vt_reputation,203.0.113.10,high,VirusTotal: 7 оценок malicious,,,simulate_block,false
+T007,virustotal,vt_reputation,198.51.100.20,high,VirusTotal: 3 оценок malicious,,,simulate_block,false
+T008,vulners,vulners_cvss,,critical,CVE-2021-44228: CVSS 10.0. Проверить версии Apache Log4j Core и обновить затронутые установки по бюллетеню поставщика.,CVE-2021-44228,10.0,recommend_update,false
+T009,vulners,vulners_cvss,,high,CVE-2023-38545: CVSS 7.5. Проверить версии curl/libcurl и обновить затронутые установки по бюллетеню поставщика.,CVE-2023-38545,7.5,recommend_update,false

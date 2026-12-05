@@ -1,0 +1,62 @@
+{
+  "synthetic": true,
+  "description": "Учебные ответы в формате VirusTotal API v3. Не получены из реального API. Оценки IP вымышлены.",
+  "responses": [
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "203.0.113.10",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 7,
+            "suspicious": 2,
+            "harmless": 41,
+            "undetected": 20
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "198.51.100.20",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 3,
+            "suspicious": 1,
+            "harmless": 45,
+            "undetected": 21
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.30",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 0,
+            "suspicious": 0,
+            "harmless": 50,
+            "undetected": 20
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "203.0.113.20",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 2,
+            "suspicious": 1,
+            "harmless": 48,
+            "undetected": 19
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "synthetic": true,
+  "description": "Учебный снимок для прогона без сети. Баллы взяты из открытых справочных материалов. Связи с событиями журнала вымышлены.",
+  "records": [
+    {
+      "cve": "CVE-2021-44228",
+      "cvss_score": 10.0,
+      "cvss_version": "3.1",
+      "product": "Apache Log4j",
+      "score_source": "https://nvd.nist.gov/vuln/detail/CVE-2021-44228"
+    },
+    {
+      "cve": "CVE-2023-38545",
+      "cvss_score": 7.5,
+      "cvss_version": "3.1",
+      "product": "curl/libcurl",
+      "score_source": "https://curl.se/docs/CVE-2023-38545.html"
+    },
+    {
+      "cve": "CVE-2023-38546",
+      "cvss_score": 3.7,
+      "cvss_version": "3.1",
+      "product": "curl/libcurl",
+      "score_source": "https://nvd.nist.gov/vuln/detail/CVE-2023-38546"
+    }
+  ]
+}

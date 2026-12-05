@@ -1,0 +1,16 @@
+.venv/
+venv/
+.idea/
+.run/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+output/
+*.sqlite3
+*.log
+/eve.json
+/eve.jsonl
